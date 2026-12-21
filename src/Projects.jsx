@@ -21,7 +21,7 @@ function Projects(){
             </article>`
 
             if(project.external_page !== ""){
-                projectString += `<a href=${project.external_page}>View this project here.</a>`
+                projectString += `<a target="_blank" href=${project.external_page}>View this project here.</a>`
             }
         });
 
