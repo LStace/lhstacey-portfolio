@@ -1,4 +1,4 @@
-﻿project_title,date_started,date_ended,category,desc,external_page,role,skills,img_dir
+﻿project_title,date_started,date_ended,category,desc,external,role,skills,img
 Tipsy Turvy,Aug-26,Aug-26,Game Jam | Game,Earn tips as an unbalanced waitress. Developed for and submitted in Manisha W's 'Do you WANNA Jam!? 2026' game jam. ,https://lstace.itch.io/tipsy-turvy,Developer,Unity | C#,TipsyTurvy.webp
 Creative Technologies Showcase 2026 Website,Nov-25,Jul-26,Volunteer | Website,"Website to adverise the 2026 Creative Technologies Showcase, an end of year celebration of students' work. ",https://2026.ctshowcase.co.uk,Technical Lead,Astro | JavaScript | HTML | CSS | Figma,Showcase2026.webp
 Recipe Management Service,Feb-26,May-26,Coursework | Website,Prototype recipe management web application. Created for second year undergraduate module Website Design and Development. ,,Solo Developer,HTML | CSS | JavaScript | Vite,RecipeManager.webp
