@@ -12,8 +12,10 @@ function Projects(){
 
     const GenerateCards = (projectData) => {
         var projectString = ""
+        const imgPathBase = './project_images/'
         projectData.forEach(project => {
             projectString += `<article class="project">
+            <img src=${imgPathBase + project.img_dir} class="project-image" />
             <h3>${ project.project_title }</h3>
             <p>${ project.date_started } to ${ project.date_ended }</p>
             <p>${ project.desc }</p>
@@ -52,7 +54,7 @@ function Projects(){
     return (
         <>
             <h2>Projects</h2>
-            <div dangerouslySetInnerHTML={{ __html: projCards }} />  
+            <section id="projects" dangerouslySetInnerHTML={{ __html: projCards }} />  
         </>
     )
 }

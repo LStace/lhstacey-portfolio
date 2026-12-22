@@ -1,9 +1,21 @@
 .project {
     margin-block: 2rem;
+    margin-bottom: 50px;
+    outline: 5px aquamarine solid;
 
 }
 
 .project-link {
     font-size: 1.25rem;
     line-height: 3rem;
+    color: rgb(14, 207, 85);
+    transition: 0.5s;
+}
+
+.project-link:hover {
+    color: aqua;
+}
+
+.project-image {
+    width: 100%;
 }

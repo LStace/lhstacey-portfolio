@@ -8,8 +8,10 @@ import '@fontsource/lacquer';
 
 createRoot(document.getElementById("root")).render(
     <StrictMode>
-        <Profile />
-        <div class="seperator"></div>
-        <Projects />
+        <main>
+            <Profile />
+            <div className="seperator"></div>
+            <Projects />
+        </main>
     </StrictMode>
 )
