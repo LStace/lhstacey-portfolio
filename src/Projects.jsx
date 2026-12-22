@@ -4,6 +4,8 @@
 
 import { useState } from 'react';
 import * as Papa from 'papaparse';
+import './Projects.css'
+
 
 function Projects(){
     const [projCards, setCards] = useState();
@@ -11,18 +13,19 @@ function Projects(){
     const GenerateCards = (projectData) => {
         var projectString = ""
         projectData.forEach(project => {
-            projectString += `<article>
+            projectString += `<article class="project">
             <h3>${ project.project_title }</h3>
             <p>${ project.date_started } to ${ project.date_ended }</p>
             <p>${ project.desc }</p>
             <p>${ project.role }</p>
             <p>${ project.category }</p>
-            <p>${ project.skills }</p>
-            </article>`
+            <p>${ project.skills }</p>`
 
             if(project.external_page !== ""){
-                projectString += `<a target="_blank" href=${project.external_page}>View this project here.</a>`
+                projectString += `<a target="_blank" href=${project.external_page} class="project-link">View this project here.</a>`
             }
+
+            projectString += "</article>"
         });
 
         setCards(projectString)

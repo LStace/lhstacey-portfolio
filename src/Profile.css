@@ -1,0 +1,17 @@
+#profile_links{
+    list-style: none;
+    display: flex;
+    padding-inline-start: 0;
+    justify-content: center;
+}
+
+#profile_links > li {
+    display: inline;
+    margin-inline: 30px;
+}
+
+#title {
+    font-size: 1.3rem;
+    line-height: 3rem;
+    font-weight: 600;
+}
