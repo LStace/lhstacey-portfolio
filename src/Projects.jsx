@@ -12,10 +12,9 @@ function Projects(){
 
     const GenerateCards = (projectData) => {
         var projectString = ""
-        const imgPathBase = './project_images/'
         projectData.forEach(project => {
             projectString += `<article class="project">
-            <img src=${imgPathBase + project.img_dir} class="project-image" />
+            <img src="./project_images/${project.img}" class="project-image" />
             <h3>${ project.project_title }</h3>
             <p>${ project.date_started } to ${ project.date_ended }</p>
             <p>${ project.desc }</p>
@@ -23,8 +22,8 @@ function Projects(){
             <p>${ project.category }</p>
             <p>${ project.skills }</p>`
 
-            if(project.external_page !== ""){
-                projectString += `<a target="_blank" href=${project.external_page} class="project-link">View this project here.</a>`
+            if(project.external !== ""){
+                projectString += `<a target="_blank" href=${project.external} class="project-link">View this project here.</a>`
             }
 
             projectString += "</article>"
